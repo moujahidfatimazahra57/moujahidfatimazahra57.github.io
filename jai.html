@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accès Projet IA – Page Professionnelle</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f0f17, #1b133d, #3f1e9a);
+            background-size: 300% 300%;
+            animation: gradientMove 6s ease infinite;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            width: 430px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(18px);
+            border-radius: 20px;
+            padding: 45px 50px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            animation: fadeUp 1.2s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 30px;
+            font-weight: 600;
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 16px;
+            font-weight: 300;
+            opacity: 0.85;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 34px;
+            font-size: 17px;
+            background: linear-gradient(135deg, #7a5aff, #b391ff);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+        }
+
+        button:hover {
+            transform: scale(1.06);
+            box-shadow: 0 10px 22px rgba(0,0,0,0.45);
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1></h1>
+        <p>Accédez à un environnement numérique avancé dédié au calcul, à la modélisation et à l’exploration intelligente des données.</p>
+
+        <button onclick="location.href='TON-LIEN-ICI'">Entrer dans le Projet</button>
+
+        <div class="footer">© 2025 — Réalisé par Fatima Zahra</div>
+    </div>
+
+</body>
+</html>
